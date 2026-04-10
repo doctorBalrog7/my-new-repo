@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500&display=swap");
+
+.home-page {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 2rem;
+  text-align: center;
+}
+
+.home-page .container {
+  min-width: 300px;
+}
+
+.quote {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.8rem, 3vw + 1rem, 3.2rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  color: var(--quote-text-color);
+  text-shadow: 0 2px 18px var(--quote-shadow-color);
+}
+
+.quoter {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--quote-author-color);
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
